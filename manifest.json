@@ -2,12 +2,28 @@
   {
     "guid": "dcad1323-649b-4b52-bdc1-303179689b9e",
     "name": "Jellyflix Core",
-    "description": "Indispensable pour tous les modules Jellyflix. Injecte les scripts dans le client web (sans JS Injector), ajoute le panneau ⚙ (couleur d'accent, taille des affiches, options des modules), les raccourcis clavier, le menu de gestion au clic droit, le lecteur vidéo façon Netflix et la cloche des nouveautés.",
-    "overview": "Base de Jellyflix : charge les modules, panneau de réglages ⚙, lecteur vidéo et notifications",
+    "description": "Indispensable pour tous les modules Jellyflix. Injecte les scripts dans le client web (sans JS Injector), refait la page Réglages (couleur d'accent, taille des affiches, options des modules) et les pages de réglages de Jellyfin, ajoute les raccourcis clavier, le menu de gestion au clic droit, le lecteur vidéo façon Netflix et la cloche des nouveautés.",
+    "overview": "Base de Jellyflix : charge les modules, page Réglages, lecteur vidéo et notifications",
     "owner": "Erusel",
     "category": "General",
     "imageUrl": "",
     "versions": [
+      {
+        "version": "1.3.0.12",
+        "changelog": "- **Page Réglages refaite** : le bouton ⚙ en bas à droite disparaît. Les réglages Jellyflix sont maintenant dans la page Réglages de Jellyfin (menu du compte → Réglages, ou touche **?**) : profil en tête (photo, « Modifier le profil », « Se déconnecter »), couleur d'accent, taille des affiches, puis les options des modules en cartes (Accueil, Fiches, Navigation, Intro, Notifications…), avec une description pour chacune.\n- Les options qui demandent un rechargement portent la mention « au rechargement » et s'appliquent en quittant les réglages (ou tout de suite avec « Appliquer maintenant »).\n- Toutes les pages de réglages (Profil, Affichage, Accueil, Lecture, Sous-titres, Contrôles, Connexion rapide) ont un menu latéral commun et un titre ; sur téléphone, le menu devient la liste de la page Réglages, avec un lien retour sur chaque page.\n- Barre « Sauvegarder » : dès qu'un champ change, elle reste en bas de l'écran tant que le bouton de Jellyfin n'est pas visible.\n- Profil : la photo est cliquable et « Changer la photo » est toujours proposé.\n- **Plus de double barre de défilement** : quand une fenêtre plein écran est ouverte (accueil Jellyflix, fiche, planning, studio…), la page derrière ne défile plus.\n- Le mode d'affichage Modern est détecté sur toutes les pages de l'utilisateur (réglages, profil…), plus seulement sur les pages de navigation : la barre Jellyflix y est donc aussi.\n- Tableau de bord : section **Jellyflix** dans le menu de gauche (Réglages Jellyflix, et les outils des modules : Studio, Planning) à la place des boutons flottants, et couleurs du thème (le bleu devient rouge ou blanc). Jellyfin n'applique pas le CSS personnalisé à l'administration, d'où ces retouches dans le Core.\n- API : `Jellyflix.settings.toggle` accepte `desc` et `group` ; nouveaux `Jellyflix.settings.open()`, `Jellyflix.appearance` et `Jellyflix.dashboard.link()`.\n- `030-panel.js` devient `030-commun.js` ; nouveaux `050-reglages.js` et `060-tableau.js`.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Core/releases/download/v1.3.0/jellyflix-core_1.3.0.12.zip",
+        "checksum": "6dcdf3317bb6956a544e447538672867",
+        "timestamp": "2026-12-28T20:34:57Z"
+      },
+      {
+        "version": "1.3.0.11",
+        "changelog": "- **Page Réglages refaite** : le bouton ⚙ en bas à droite disparaît. Les réglages Jellyflix sont maintenant dans la page Réglages de Jellyfin (menu du compte → Réglages, ou touche **?**) : profil en tête (photo, « Modifier le profil », « Se déconnecter »), couleur d'accent, taille des affiches, puis les options des modules en cartes (Accueil, Fiches, Navigation, Intro, Notifications…), avec une description pour chacune.\n- Les options qui demandent un rechargement portent la mention « au rechargement » et s'appliquent en quittant les réglages (ou tout de suite avec « Appliquer maintenant »).\n- Toutes les pages de réglages (Profil, Affichage, Accueil, Lecture, Sous-titres, Contrôles, Connexion rapide) ont un menu latéral commun et un titre ; sur téléphone, le menu devient la liste de la page Réglages, avec un lien retour sur chaque page.\n- Barre « Sauvegarder » : dès qu'un champ change, elle reste en bas de l'écran tant que le bouton de Jellyfin n'est pas visible.\n- Profil : la photo est cliquable et « Changer la photo » est toujours proposé.\n- **Plus de double barre de défilement** : quand une fenêtre plein écran est ouverte (accueil Jellyflix, fiche, planning, studio…), la page derrière ne défile plus.\n- Le mode d'affichage Modern est détecté sur toutes les pages de l'utilisateur (réglages, profil…), plus seulement sur les pages de navigation : la barre Jellyflix y est donc aussi.\n- Tableau de bord : section **Jellyflix** dans le menu de gauche (Réglages Jellyflix, et les outils des modules : Studio, Planning) à la place des boutons flottants, et couleurs du thème (le bleu devient rouge ou blanc). Jellyfin n'applique pas le CSS personnalisé à l'administration, d'où ces retouches dans le Core.\n- API : `Jellyflix.settings.toggle` accepte `desc` et `group` ; nouveaux `Jellyflix.settings.open()`, `Jellyflix.appearance` et `Jellyflix.dashboard.link()`.\n- `030-panel.js` devient `030-commun.js` ; nouveaux `050-reglages.js` et `060-tableau.js`.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Core/releases/download/v1.3.0/jellyflix-core_1.3.0.11.zip",
+        "checksum": "b9a2cbb53a696da4b2d84a920eaf5e98",
+        "timestamp": "2026-12-28T20:34:57Z"
+      },
       {
         "version": "1.2.0.12",
         "changelog": "- Le lecteur vidéo (`350-player.js`) et la cloche des notifications (`800-notif-reglages.js`, `810-notify.js`) font maintenant partie du Core : les plugins Jellyflix Lecteur et Jellyflix Notifications ne sont plus publiés.\n- S'ils sont encore installés, leurs scripts sont ignorés (`JellyflixReplaces`) : désinstallez-les.\n- Code repris sans changement, à la même place dans le bundle.",
@@ -68,6 +84,22 @@
     "imageUrl": "",
     "versions": [
       {
+        "version": "1.1.0.12",
+        "changelog": "- Nécessite **Jellyflix Core 1.3.0** : les options passent dans la nouvelle page Réglages, rangées en cartes (Accueil, Fiches, Navigation, Intro, Animations) avec une description pour chacune.\n- **Barre de navigation** : la même partout, y compris sur les pages de réglages et le profil (avant, ces pages gardaient la barre de Jellyfin, avec le titre « Paramètres » et le menu).\n- **Photo de profil** : elle s'affiche tout de suite en haut à droite. Avant, elle ne venait qu'après un passage par la page Profil, car la barre lisait un cache de Jellyfin parfois périmé ; elle est maintenant relue sur le serveur.\n- Menu du compte refait, le même en Legacy et en Modern : Réglages, Profil, et pour les administrateurs Tableau de bord et Studio métadonnées, puis Se déconnecter.\n- Pages hors connexion (« Qui regarde ? », mot de passe oublié…) : plus de barre Jellyflix, juste le logo (classe `body.nf-standalone`).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Interface/releases/download/v1.1.0/jellyflix-interface_1.1.0.12.zip",
+        "checksum": "93e1685b8cefa67d985640275d66477a",
+        "timestamp": "2026-12-28T20:35:14Z"
+      },
+      {
+        "version": "1.1.0.11",
+        "changelog": "- Nécessite **Jellyflix Core 1.3.0** : les options passent dans la nouvelle page Réglages, rangées en cartes (Accueil, Fiches, Navigation, Intro, Animations) avec une description pour chacune.\n- **Barre de navigation** : la même partout, y compris sur les pages de réglages et le profil (avant, ces pages gardaient la barre de Jellyfin, avec le titre « Paramètres » et le menu).\n- **Photo de profil** : elle s'affiche tout de suite en haut à droite. Avant, elle ne venait qu'après un passage par la page Profil, car la barre lisait un cache de Jellyfin parfois périmé ; elle est maintenant relue sur le serveur.\n- Menu du compte refait, le même en Legacy et en Modern : Réglages, Profil, et pour les administrateurs Tableau de bord et Studio métadonnées, puis Se déconnecter.\n- Pages hors connexion (« Qui regarde ? », mot de passe oublié…) : plus de barre Jellyflix, juste le logo (classe `body.nf-standalone`).",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Interface/releases/download/v1.1.0/jellyflix-interface_1.1.0.11.zip",
+        "checksum": "664904365f9f139d9e3891972b91e115",
+        "timestamp": "2026-12-28T20:35:14Z"
+      },
+      {
         "version": "1.0.0.12",
         "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-intro.js, jellyflix-nav.js, jellyflix-hero.js, jellyflix-extras.js, jellyflix-library.js, jellyflix-modal.js, jellyflix-motion.js et une partie de jellyflix-plus.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Réunit les plugins Jellyflix Intro, Navigation, Accueil, Fiches et Animations, qui ne sont plus publiés. S'ils sont encore installés, Jellyflix Core 1.1.0 ignore leurs scripts.\n- Les liens « Planning » et « Studio métadonnées » n’apparaissent que si les modules correspondants sont installés.\n- Les bandes-annonces YouTube utilisent le moteur partagé de Jellyflix Core (un seul écouteur au lieu de trois).",
         "targetAbi": "12.0.0.0",
@@ -94,6 +126,22 @@
     "category": "General",
     "imageUrl": "",
     "versions": [
+      {
+        "version": "1.0.2.12",
+        "changelog": "- Accès depuis la section « Jellyflix » du menu du tableau de bord (Jellyflix Core 1.3.0) à la place du bouton flottant. Avec un Core plus ancien, le bouton flottant reste.\n- Le raccourci de la page Réglages (ancien panneau ⚙) est inchangé.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Studio/releases/download/v1.0.2/jellyflix-studio_1.0.2.12.zip",
+        "checksum": "55e841f72c5123963f189c56a61d8ddd",
+        "timestamp": "2026-12-28T20:34:57Z"
+      },
+      {
+        "version": "1.0.2.11",
+        "changelog": "- Accès depuis la section « Jellyflix » du menu du tableau de bord (Jellyflix Core 1.3.0) à la place du bouton flottant. Avec un Core plus ancien, le bouton flottant reste.\n- Le raccourci de la page Réglages (ancien panneau ⚙) est inchangé.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Studio/releases/download/v1.0.2/jellyflix-studio_1.0.2.11.zip",
+        "checksum": "2db30cdbc38f6e1f3bb604bc2c4b6bed",
+        "timestamp": "2026-12-28T20:34:57Z"
+      },
       {
         "version": "1.0.1.12",
         "changelog": "- Fichiers renumérotés (`600-studio.js`) : Jellyflix Core 1.1.0 assemble les scripts de tous les modules dans l'ordre de ce numéro, comme l'ancien bundle.\n- Nécessite Jellyflix Core 1.1.0 ou plus.",
@@ -137,6 +185,22 @@
     "category": "General",
     "imageUrl": "",
     "versions": [
+      {
+        "version": "1.0.2.12",
+        "changelog": "- Accès « Planning » depuis la section « Jellyflix » du menu du tableau de bord (Jellyflix Core 1.3.0) à la place du bouton flottant. Avec un Core plus ancien, le bouton flottant reste.\n- Le raccourci de la page Réglages (ancien panneau ⚙) est inchangé.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Planning/releases/download/v1.0.2/jellyflix-planning_1.0.2.12.zip",
+        "checksum": "037512d18657a9bc11729fa9d83c7e20",
+        "timestamp": "2026-12-28T20:35:00Z"
+      },
+      {
+        "version": "1.0.2.11",
+        "changelog": "- Accès « Planning » depuis la section « Jellyflix » du menu du tableau de bord (Jellyflix Core 1.3.0) à la place du bouton flottant. Avec un Core plus ancien, le bouton flottant reste.\n- Le raccourci de la page Réglages (ancien panneau ⚙) est inchangé.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Planning/releases/download/v1.0.2/jellyflix-planning_1.0.2.11.zip",
+        "checksum": "6f4efebf62134243b6a5ea63432e52bd",
+        "timestamp": "2026-12-28T20:35:00Z"
+      },
       {
         "version": "1.0.1.12",
         "changelog": "- Fichiers renumérotés (`700-planning.js`) : Jellyflix Core 1.1.0 assemble les scripts de tous les modules dans l'ordre de ce numéro, comme l'ancien bundle.\n- Nécessite Jellyflix Core 1.1.0 ou plus.",
