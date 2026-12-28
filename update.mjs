@@ -6,10 +6,9 @@ import fs from "node:fs";
 import crypto from "node:crypto";
 
 const OWNER = "Erusel";
-// Jellyflix Intro, Navigation, Accueil, Fiches et Animations (1.0.0) sont réunis dans Jellyflix Interface
-const REPOS = [
-  "Jellyflix-Core", "Jellyflix-Interface", "Jellyflix-Lecteur", "Jellyflix-Studio", "Jellyflix-Planning", "Jellyflix-Notifications"
-];
+// Jellyflix Intro, Navigation, Accueil, Fiches et Animations sont réunis dans Jellyflix Interface ;
+// Jellyflix Lecteur et Notifications font partie de Jellyflix Core depuis la 1.2.0
+const REPOS = ["Jellyflix-Core", "Jellyflix-Interface", "Jellyflix-Studio", "Jellyflix-Planning"];
 // suffixe de version → version minimale de Jellyfin (targetAbi)
 const ABI = { 11: "10.11.0.0", 12: "12.0.0.0" };
 const FILE = new URL("./manifest.json", import.meta.url);

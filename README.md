@@ -18,18 +18,16 @@ Ajoutez aussi le [thème CSS Jellyflix](https://github.com/Erusel/Jellyflix) dan
 
 > Vous utilisiez l'ancien bundle collé dans JS Injector ? Supprimez-le, sinon tout tourne deux fois.
 >
-> Vous aviez Jellyflix Intro, Navigation, Accueil, Fiches ou Animations ? Ils sont réunis dans **Jellyflix Interface** : installez-le, mettez Jellyflix Core à jour, puis désinstallez les cinq anciens.
+> Vous aviez des modules Jellyflix séparés ? Intro, Navigation, Accueil, Fiches et Animations sont réunis dans **Jellyflix Interface** ; Lecteur et Notifications sont dans **Jellyflix Core** 1.2.0. Installez Interface, mettez Core à jour, puis désinstallez les anciens.
 
 ## Les plugins
 
 | Plugin | Contenu |
 |---|---|
-| [Jellyflix Core](https://github.com/Erusel/Jellyflix-Core) | **indispensable** : charge les modules, panneau ⚙, raccourcis, clic droit |
+| [Jellyflix Core](https://github.com/Erusel/Jellyflix-Core) | **indispensable** : charge les modules, panneau ⚙, raccourcis, clic droit, lecteur vidéo, notifications |
 | [Jellyflix Interface](https://github.com/Erusel/Jellyflix-Interface) | barre de navigation, « Surprends-moi », bandeau d'accueil, Top 10, pages Films / Séries, fiche en fenêtre, aperçu au survol, pastilles qualité, intro, animations |
-| [Jellyflix Lecteur](https://github.com/Erusel/Jellyflix-Lecteur) | lecteur vidéo façon Netflix |
 | [Jellyflix Studio](https://github.com/Erusel/Jellyflix-Studio) | gestionnaire de métadonnées (administrateurs) |
 | [Jellyflix Planning](https://github.com/Erusel/Jellyflix-Planning) | planning des séances entre amis |
-| [Jellyflix Notifications](https://github.com/Erusel/Jellyflix-Notifications) | cloche des nouveautés |
 
 Chaque plugin existe en deux variantes, choisies automatiquement par Jellyfin : `X.Y.Z.11` pour Jellyfin 10.11, `X.Y.Z.12` pour Jellyfin 12.x.
 
