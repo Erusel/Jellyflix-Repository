@@ -24,7 +24,7 @@ Ajoutez aussi le [thème CSS Jellyflix](https://github.com/Erusel/Jellyflix) dan
 
 | Plugin | Contenu |
 |---|---|
-| [Jellyflix Core](https://github.com/Erusel/Jellyflix-Core) | **indispensable** : charge les modules, panneau ⚙, raccourcis, clic droit, lecteur vidéo, notifications |
+| [Jellyflix Core](https://github.com/Erusel/Jellyflix-Core) | **indispensable** : charge les modules, page Réglages, raccourcis, clic droit, lecteur vidéo, notifications |
 | [Jellyflix Interface](https://github.com/Erusel/Jellyflix-Interface) | barre de navigation, « Surprends-moi », bandeau d'accueil, Top 10, pages Films / Séries, fiche en fenêtre, aperçu au survol, pastilles qualité, intro, animations |
 | [Jellyflix Studio](https://github.com/Erusel/Jellyflix-Studio) | gestionnaire de métadonnées (administrateurs) |
 | [Jellyflix Planning](https://github.com/Erusel/Jellyflix-Planning) | planning des séances entre amis |
