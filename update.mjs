@@ -6,9 +6,9 @@ import fs from "node:fs";
 import crypto from "node:crypto";
 
 const OWNER = "Erusel";
+// Jellyflix Intro, Navigation, Accueil, Fiches et Animations (1.0.0) sont réunis dans Jellyflix Interface
 const REPOS = [
-  "Jellyflix-Core", "Jellyflix-Intro", "Jellyflix-Navigation", "Jellyflix-Accueil", "Jellyflix-Fiches",
-  "Jellyflix-Lecteur", "Jellyflix-Studio", "Jellyflix-Planning", "Jellyflix-Notifications", "Jellyflix-Animations"
+  "Jellyflix-Core", "Jellyflix-Interface", "Jellyflix-Lecteur", "Jellyflix-Studio", "Jellyflix-Planning", "Jellyflix-Notifications"
 ];
 // suffixe de version → version minimale de Jellyfin (targetAbi)
 const ABI = { 11: "10.11.0.0", 12: "12.0.0.0" };

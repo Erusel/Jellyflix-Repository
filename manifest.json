@@ -9,6 +9,22 @@
     "imageUrl": "",
     "versions": [
       {
+        "version": "1.1.0.12",
+        "changelog": "- Les scripts de tous les modules sont assemblés ensemble, dans l'ordre du numéro qui commence leur nom (`010-base.js`, `350-player.js`, `900-motion.js`…) : c'est l'ordre exact de l'ancien bundle, et les animations passent bien en dernier.\n- Nouveau plugin **Jellyflix Interface**, qui réunit Intro, Navigation, Accueil, Fiches et Animations. Si les anciens sont encore installés, leurs scripts sont ignorés (propriété `JellyflixReplaces`), avec un avertissement dans le journal et dans la page *Paramètres*.\n- La propriété `JellyflixOrder` des plugins n'est plus utilisée.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Core/releases/download/v1.1.0/jellyflix-core_1.1.0.12.zip",
+        "checksum": "7d9ea3ef13a5e78e5ccab7eeb5ab80bb",
+        "timestamp": "2026-12-28T19:09:14Z"
+      },
+      {
+        "version": "1.1.0.11",
+        "changelog": "- Les scripts de tous les modules sont assemblés ensemble, dans l'ordre du numéro qui commence leur nom (`010-base.js`, `350-player.js`, `900-motion.js`…) : c'est l'ordre exact de l'ancien bundle, et les animations passent bien en dernier.\n- Nouveau plugin **Jellyflix Interface**, qui réunit Intro, Navigation, Accueil, Fiches et Animations. Si les anciens sont encore installés, leurs scripts sont ignorés (propriété `JellyflixReplaces`), avec un avertissement dans le journal et dans la page *Paramètres*.\n- La propriété `JellyflixOrder` des plugins n'est plus utilisée.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Core/releases/download/v1.1.0/jellyflix-core_1.1.0.11.zip",
+        "checksum": "243c0b95e58a9d97b22637bc4d497688",
+        "timestamp": "2026-12-28T19:09:14Z"
+      },
+      {
         "version": "1.0.0.12",
         "changelog": "- Première version en vrai plugin Jellyfin : remplace l'ancien bundle collé dans JS Injector.\n- Injection automatique des scripts Jellyflix dans le client web, sans JS Injector ni File Transformation.\n- Bundle unique `/Jellyflix/client.js` : modules détectés automatiquement, chargés dans l'ordre, chacun isolé par un `try / catch`.\n- Panneau ⚙, toast, raccourcis et barre au scroll repris de `jellyflix-plus.js` ; les modules y ajoutent leurs options via `Jellyflix.settings`.\n- `jellyflix-compat.js` et `jellyflix-manage.js` repris sans changement.\n- Moteur commun pour les bandes-annonces YouTube (il était recopié dans trois scripts).\n- Page *Paramètres* du plugin : liste des modules détectés.",
         "targetAbi": "12.0.0.0",
@@ -27,110 +43,29 @@
     ]
   },
   {
-    "guid": "b5015b37-3d12-47ed-a947-b3c1d28fd868",
-    "name": "Jellyflix Intro",
-    "description": "Animation d'ouverture façon Netflix (canvas, ~1,7 s), jouée à l'ouverture du site et au lancement d'un film ou d'un épisode. Nécessite Jellyflix Core.",
-    "overview": "Animation d'ouverture façon Netflix",
+    "guid": "c165cad8-29d6-458a-97c2-51d8ec92174c",
+    "name": "Jellyflix Interface",
+    "description": "L'interface Jellyflix : barre de navigation et « Surprends-moi », bandeau d'accueil avec bandes-annonces, Top 10, pages Films / Séries, fiche en fenêtre, aperçu au survol, pastilles qualité, intro animée et animations fluides. Nécessite Jellyflix Core.",
+    "overview": "Accueil, fiches, navigation, intro et animations façon Netflix",
     "owner": "Erusel",
     "category": "General",
     "imageUrl": "",
     "versions": [
       {
         "version": "1.0.0.12",
-        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-intro.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).",
+        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-intro.js, jellyflix-nav.js, jellyflix-hero.js, jellyflix-extras.js, jellyflix-library.js, jellyflix-modal.js, jellyflix-motion.js et une partie de jellyflix-plus.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Réunit les plugins Jellyflix Intro, Navigation, Accueil, Fiches et Animations, qui ne sont plus publiés. S'ils sont encore installés, Jellyflix Core 1.1.0 ignore leurs scripts.\n- Les liens « Planning » et « Studio métadonnées » n’apparaissent que si les modules correspondants sont installés.\n- Les bandes-annonces YouTube utilisent le moteur partagé de Jellyflix Core (un seul écouteur au lieu de trois).",
         "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/Erusel/Jellyflix-Intro/releases/download/v1.0.0/jellyflix-intro_1.0.0.12.zip",
-        "checksum": "985c4b42266fa2a6a3e4a2b9791393d8",
-        "timestamp": "2026-12-28T18:54:20Z"
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Interface/releases/download/v1.0.0/jellyflix-interface_1.0.0.12.zip",
+        "checksum": "a7364e85450d3a218802b5fb5ac52c33",
+        "timestamp": "2026-12-28T19:09:07Z"
       },
       {
         "version": "1.0.0.11",
-        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-intro.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).",
+        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-intro.js, jellyflix-nav.js, jellyflix-hero.js, jellyflix-extras.js, jellyflix-library.js, jellyflix-modal.js, jellyflix-motion.js et une partie de jellyflix-plus.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Réunit les plugins Jellyflix Intro, Navigation, Accueil, Fiches et Animations, qui ne sont plus publiés. S'ils sont encore installés, Jellyflix Core 1.1.0 ignore leurs scripts.\n- Les liens « Planning » et « Studio métadonnées » n’apparaissent que si les modules correspondants sont installés.\n- Les bandes-annonces YouTube utilisent le moteur partagé de Jellyflix Core (un seul écouteur au lieu de trois).",
         "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Erusel/Jellyflix-Intro/releases/download/v1.0.0/jellyflix-intro_1.0.0.11.zip",
-        "checksum": "0582246dfe56493bd7f45473a9592670",
-        "timestamp": "2026-12-28T18:54:20Z"
-      }
-    ]
-  },
-  {
-    "guid": "8d88bb2c-db8c-4c62-86e9-1b9bff26f121",
-    "name": "Jellyflix Navigation",
-    "description": "Nouvelle barre du haut façon Netflix (logo, bibliothèques, recherche, menu du compte) et bouton « Surprends-moi » qui choisit un film au hasard (touche R). Nécessite Jellyflix Core.",
-    "overview": "Barre de navigation façon Netflix et bouton « Surprends-moi »",
-    "owner": "Erusel",
-    "category": "General",
-    "imageUrl": "",
-    "versions": [
-      {
-        "version": "1.0.0.12",
-        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-nav.js et la partie « Surprends-moi » de jellyflix-plus.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Les liens « Planning » et « Studio métadonnées » n’apparaissent que si les modules correspondants sont installés.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/Erusel/Jellyflix-Navigation/releases/download/v1.0.0/jellyflix-navigation_1.0.0.12.zip",
-        "checksum": "a2993d4333ade9a96019e2c2ca484310",
-        "timestamp": "2026-12-28T18:54:01Z"
-      },
-      {
-        "version": "1.0.0.11",
-        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-nav.js et la partie « Surprends-moi » de jellyflix-plus.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Les liens « Planning » et « Studio métadonnées » n’apparaissent que si les modules correspondants sont installés.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Erusel/Jellyflix-Navigation/releases/download/v1.0.0/jellyflix-navigation_1.0.0.11.zip",
-        "checksum": "2dbfe45570dfbe48e4fd8946424f910c",
-        "timestamp": "2026-12-28T18:54:01Z"
-      }
-    ]
-  },
-  {
-    "guid": "e2b971af-0db8-4ed1-8387-017d8e1ca0af",
-    "name": "Jellyflix Accueil",
-    "description": "Bandeau d'accueil avec bandes-annonces, rangée « Top 10 du moment », pages Films / Séries façon Netflix (rangées par genre, vue grille) et accueil Jellyflix en mode Modern. Nécessite Jellyflix Core.",
-    "overview": "Bandeau d'accueil, Top 10 et pages Films / Séries façon Netflix",
-    "owner": "Erusel",
-    "category": "General",
-    "imageUrl": "",
-    "versions": [
-      {
-        "version": "1.0.0.12",
-        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-hero.js, jellyflix-library.js et la partie Top 10 de jellyflix-extras.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Les bandes-annonces YouTube utilisent le moteur partagé de Jellyflix Core (un seul écouteur au lieu de trois).",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/Erusel/Jellyflix-Accueil/releases/download/v1.0.0/jellyflix-accueil_1.0.0.12.zip",
-        "checksum": "11842152d9f30a6d2587905182787351",
-        "timestamp": "2026-12-28T18:54:05Z"
-      },
-      {
-        "version": "1.0.0.11",
-        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-hero.js, jellyflix-library.js et la partie Top 10 de jellyflix-extras.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Les bandes-annonces YouTube utilisent le moteur partagé de Jellyflix Core (un seul écouteur au lieu de trois).",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Erusel/Jellyflix-Accueil/releases/download/v1.0.0/jellyflix-accueil_1.0.0.11.zip",
-        "checksum": "4a2ecc7c94806c43e3db9e61baffde7a",
-        "timestamp": "2026-12-28T18:54:05Z"
-      }
-    ]
-  },
-  {
-    "guid": "3bce02cc-1112-417f-bc36-d47f9a754f7f",
-    "name": "Jellyflix Fiches",
-    "description": "Fiche d'un film / d'une série en fenêtre par-dessus la page, aperçu agrandi au survol des affiches (avec bande-annonce) et pastilles qualité (4K, HDR, Dolby Atmos, langues…) sur les pages de détails. Nécessite Jellyflix Core.",
-    "overview": "Fiche en fenêtre, aperçu au survol et pastilles qualité",
-    "owner": "Erusel",
-    "category": "General",
-    "imageUrl": "",
-    "versions": [
-      {
-        "version": "1.0.0.12",
-        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-modal.js, la partie aperçu de jellyflix-extras.js et les pastilles de jellyflix-plus.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Les bandes-annonces YouTube utilisent le moteur partagé de Jellyflix Core (un seul écouteur au lieu de trois).",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/Erusel/Jellyflix-Fiches/releases/download/v1.0.0/jellyflix-fiches_1.0.0.12.zip",
-        "checksum": "4078b87ea69b31ddab5e33a428d4109f",
-        "timestamp": "2026-12-28T18:54:16Z"
-      },
-      {
-        "version": "1.0.0.11",
-        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-modal.js, la partie aperçu de jellyflix-extras.js et les pastilles de jellyflix-plus.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Les bandes-annonces YouTube utilisent le moteur partagé de Jellyflix Core (un seul écouteur au lieu de trois).",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Erusel/Jellyflix-Fiches/releases/download/v1.0.0/jellyflix-fiches_1.0.0.11.zip",
-        "checksum": "57ddc63f0b6d2f60b6ab7a99662398a6",
-        "timestamp": "2026-12-28T18:54:16Z"
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Interface/releases/download/v1.0.0/jellyflix-interface_1.0.0.11.zip",
+        "checksum": "9f4b00ceb6d2f2e93eb19dc645730e1f",
+        "timestamp": "2026-12-28T19:09:07Z"
       }
     ]
   },
@@ -143,6 +78,22 @@
     "category": "General",
     "imageUrl": "",
     "versions": [
+      {
+        "version": "1.0.1.12",
+        "changelog": "- Fichiers renumérotés (`350-player.js`) : Jellyflix Core 1.1.0 assemble les scripts de tous les modules dans l'ordre de ce numéro, comme l'ancien bundle.\n- Nécessite Jellyflix Core 1.1.0 ou plus.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Lecteur/releases/download/v1.0.1/jellyflix-lecteur_1.0.1.12.zip",
+        "checksum": "a02767725221861f37b76d1b273feade",
+        "timestamp": "2026-12-28T19:09:19Z"
+      },
+      {
+        "version": "1.0.1.11",
+        "changelog": "- Fichiers renumérotés (`350-player.js`) : Jellyflix Core 1.1.0 assemble les scripts de tous les modules dans l'ordre de ce numéro, comme l'ancien bundle.\n- Nécessite Jellyflix Core 1.1.0 ou plus.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Lecteur/releases/download/v1.0.1/jellyflix-lecteur_1.0.1.11.zip",
+        "checksum": "3295d5fdd194467222d109534a000a62",
+        "timestamp": "2026-12-28T19:09:19Z"
+      },
       {
         "version": "1.0.0.12",
         "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-player.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).",
@@ -171,6 +122,22 @@
     "imageUrl": "",
     "versions": [
       {
+        "version": "1.0.1.12",
+        "changelog": "- Fichiers renumérotés (`600-studio.js`) : Jellyflix Core 1.1.0 assemble les scripts de tous les modules dans l'ordre de ce numéro, comme l'ancien bundle.\n- Nécessite Jellyflix Core 1.1.0 ou plus.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Studio/releases/download/v1.0.1/jellyflix-studio_1.0.1.12.zip",
+        "checksum": "438a802da117ac3580a0e6d995778d6d",
+        "timestamp": "2026-12-28T19:09:16Z"
+      },
+      {
+        "version": "1.0.1.11",
+        "changelog": "- Fichiers renumérotés (`600-studio.js`) : Jellyflix Core 1.1.0 assemble les scripts de tous les modules dans l'ordre de ce numéro, comme l'ancien bundle.\n- Nécessite Jellyflix Core 1.1.0 ou plus.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Studio/releases/download/v1.0.1/jellyflix-studio_1.0.1.11.zip",
+        "checksum": "de93eea6e015efbfd85069e223e04c56",
+        "timestamp": "2026-12-28T19:09:16Z"
+      },
+      {
         "version": "1.0.0.12",
         "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-studio.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Le bouton « Planning des séances » de la barre latérale n’apparaît que si Jellyflix Planning est installé.",
         "targetAbi": "12.0.0.0",
@@ -197,6 +164,22 @@
     "category": "General",
     "imageUrl": "",
     "versions": [
+      {
+        "version": "1.0.1.12",
+        "changelog": "- Fichiers renumérotés (`700-planning.js`) : Jellyflix Core 1.1.0 assemble les scripts de tous les modules dans l'ordre de ce numéro, comme l'ancien bundle.\n- Nécessite Jellyflix Core 1.1.0 ou plus.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Planning/releases/download/v1.0.1/jellyflix-planning_1.0.1.12.zip",
+        "checksum": "e807bb41b85859f6cd619523ff328654",
+        "timestamp": "2026-12-28T19:09:19Z"
+      },
+      {
+        "version": "1.0.1.11",
+        "changelog": "- Fichiers renumérotés (`700-planning.js`) : Jellyflix Core 1.1.0 assemble les scripts de tous les modules dans l'ordre de ce numéro, comme l'ancien bundle.\n- Nécessite Jellyflix Core 1.1.0 ou plus.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Planning/releases/download/v1.0.1/jellyflix-planning_1.0.1.11.zip",
+        "checksum": "6768fd8230fff05962f08d8ab0734c14",
+        "timestamp": "2026-12-28T19:09:19Z"
+      },
       {
         "version": "1.0.0.12",
         "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-planning.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).\n- Le planning est enregistré sur le serveur par le plugin (`/Jellyflix/Planning`) au lieu de la mention de connexion, qui était lisible sans compte. Migration automatique à la première visite d’un administrateur.",
@@ -225,6 +208,22 @@
     "imageUrl": "",
     "versions": [
       {
+        "version": "1.0.1.12",
+        "changelog": "- Fichiers renumérotés (`800-reglages.js`, `810-notify.js`) : Jellyflix Core 1.1.0 assemble les scripts de tous les modules dans l'ordre de ce numéro, comme l'ancien bundle.\n- Nécessite Jellyflix Core 1.1.0 ou plus.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Notifications/releases/download/v1.0.1/jellyflix-notifications_1.0.1.12.zip",
+        "checksum": "7dbe9b90c7aeed63d6943bf70269ef03",
+        "timestamp": "2026-12-28T19:09:20Z"
+      },
+      {
+        "version": "1.0.1.11",
+        "changelog": "- Fichiers renumérotés (`800-reglages.js`, `810-notify.js`) : Jellyflix Core 1.1.0 assemble les scripts de tous les modules dans l'ordre de ce numéro, comme l'ancien bundle.\n- Nécessite Jellyflix Core 1.1.0 ou plus.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Notifications/releases/download/v1.0.1/jellyflix-notifications_1.0.1.11.zip",
+        "checksum": "eed200d28560d38629ee9950ca08829d",
+        "timestamp": "2026-12-28T19:09:20Z"
+      },
+      {
         "version": "1.0.0.12",
         "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-notify.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).",
         "targetAbi": "12.0.0.0",
@@ -239,33 +238,6 @@
         "sourceUrl": "https://github.com/Erusel/Jellyflix-Notifications/releases/download/v1.0.0/jellyflix-notifications_1.0.0.11.zip",
         "checksum": "1946fe4e4369819d26c6542792fef395",
         "timestamp": "2026-12-28T18:54:04Z"
-      }
-    ]
-  },
-  {
-    "guid": "6023082a-2a99-49a2-9dd3-befd2e2d54cf",
-    "name": "Jellyflix Animations",
-    "description": "Apparitions échelonnées, fondus, squelettes de chargement, menus qui glissent, retour tactile. Respecte « réduire les animations » du système. Nécessite Jellyflix Core.",
-    "overview": "Animations fluides dans toute l'interface",
-    "owner": "Erusel",
-    "category": "General",
-    "imageUrl": "",
-    "versions": [
-      {
-        "version": "1.0.0.12",
-        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-motion.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/Erusel/Jellyflix-Animations/releases/download/v1.0.0/jellyflix-animations_1.0.0.12.zip",
-        "checksum": "bdc3ac9b2986a96fb155ce52be5ecac4",
-        "timestamp": "2026-12-28T18:53:46Z"
-      },
-      {
-        "version": "1.0.0.11",
-        "changelog": "- Première version en vrai plugin Jellyfin, reprise de jellyflix-motion.js (ancien bundle collé dans JS Injector).\n- Les options et boutons s'ajoutent au panneau ⚙ via `Jellyflix.settings` (Jellyflix Core).",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Erusel/Jellyflix-Animations/releases/download/v1.0.0/jellyflix-animations_1.0.0.11.zip",
-        "checksum": "e9dff4bc433425072f0f7c61ca974b0d",
-        "timestamp": "2026-12-28T18:53:46Z"
       }
     ]
   }
