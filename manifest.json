@@ -9,6 +9,22 @@
     "imageUrl": "",
     "versions": [
       {
+        "version": "1.3.2.12",
+        "changelog": "- **Cadre gris autour des vignettes** : la page Réglages (1.3.0) utilisait les classes `.nf-card` et `.nf-btn`, déjà prises par les cartes des rangées et les boutons du bandeau. Les vignettes paysage avaient donc une marge et un fond gris, et les boutons Lecture / Plus d'infos du bandeau recevaient aussi des règles de la page Réglages. Les classes de la page Réglages sont renommées (`.nf-scard`, `.nf-sbtn`).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Core/releases/download/v1.3.2/jellyflix-core_1.3.2.12.zip",
+        "checksum": "78965af93a8115e771e6a2e104f2fddf",
+        "timestamp": "2026-12-29T10:30:17Z"
+      },
+      {
+        "version": "1.3.2.11",
+        "changelog": "- **Cadre gris autour des vignettes** : la page Réglages (1.3.0) utilisait les classes `.nf-card` et `.nf-btn`, déjà prises par les cartes des rangées et les boutons du bandeau. Les vignettes paysage avaient donc une marge et un fond gris, et les boutons Lecture / Plus d'infos du bandeau recevaient aussi des règles de la page Réglages. Les classes de la page Réglages sont renommées (`.nf-scard`, `.nf-sbtn`).",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Core/releases/download/v1.3.2/jellyflix-core_1.3.2.11.zip",
+        "checksum": "da6fa08047506f91c43a61a9d3010088",
+        "timestamp": "2026-12-29T10:30:17Z"
+      },
+      {
         "version": "1.3.1.12",
         "changelog": "- **Lecteur : contrôles qui manquaient.** Jellyfin 12 garde plusieurs pages lecteur en mémoire (une seule affichée). Dès la 2e vidéo sans recharger la page, la barre de progression et les boutons Jellyflix restaient accrochés à l'ancienne page, cachée. Le lecteur vise maintenant toujours la page affichée.\n- La barre de progression de Jellyfin n'est masquée que si celle de Jellyflix est bien à côté : il reste toujours une barre.\n- Double-clic sur les côtés, double tape et touches **J** / **L** (±10 s) : ils ne faisaient rien (erreur « seek is not a function », une variable portait le même nom que la fonction).\n- Le calque du lecteur, transparent aux clics, ne bloque plus le défilement de la page.",
         "targetAbi": "12.0.0.0",
@@ -99,6 +115,22 @@
     "category": "General",
     "imageUrl": "",
     "versions": [
+      {
+        "version": "1.2.1.12",
+        "changelog": "- **Apparitions refaites** : les cartes, rangées et épisodes apparaissent quand ils arrivent à l'écran, et plus tous d'un coup au chargement (une rangée plus bas s'anime quand on y descend). Les cartes d'une rangée apparaissent ensemble, de gauche à droite. Une animation ne se rejoue plus quand un élément change de place, et les rangées ne montent plus en même temps que leurs cartes : elles se fondent.\n- **Ouverture du site** : écran noir tout de suite quand l'intro JELLYFLIX va jouer (l'accueil s'affichait une fraction de seconde avant elle). Pendant l'intro, les apparitions de la page attendent : elles se jouent quand l'intro s'efface, au lieu de se terminer derrière elle.\n- **Mode Modern** : au démarrage, la barre et l'accueil de Jellyfin ne s'affichent plus avant ceux de Jellyflix ; l'accueil natif ne se voit plus à travers pendant le fondu. En changeant de page (Accueil, Films, Séries), le fond reste sombre et seul le contenu fait le fondu : la page native n'apparaît plus dessous.\n- **Pages Films / Séries** : la place du bandeau est réservée dès l'ouverture, les rangées ne sautent plus vers le bas quand il arrive. Sur un écran peu haut, un grand logo ne remonte plus sous le titre et les pastilles.\n- Menu du compte : une seule animation d'ouverture, courte (l'ancienne, plus lente, passait par-dessus celle du nouveau menu).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Interface/releases/download/v1.2.1/jellyflix-interface_1.2.1.12.zip",
+        "checksum": "a77f43725b76d0a7d616b48826bf9559",
+        "timestamp": "2026-12-29T10:30:29Z"
+      },
+      {
+        "version": "1.2.1.11",
+        "changelog": "- **Apparitions refaites** : les cartes, rangées et épisodes apparaissent quand ils arrivent à l'écran, et plus tous d'un coup au chargement (une rangée plus bas s'anime quand on y descend). Les cartes d'une rangée apparaissent ensemble, de gauche à droite. Une animation ne se rejoue plus quand un élément change de place, et les rangées ne montent plus en même temps que leurs cartes : elles se fondent.\n- **Ouverture du site** : écran noir tout de suite quand l'intro JELLYFLIX va jouer (l'accueil s'affichait une fraction de seconde avant elle). Pendant l'intro, les apparitions de la page attendent : elles se jouent quand l'intro s'efface, au lieu de se terminer derrière elle.\n- **Mode Modern** : au démarrage, la barre et l'accueil de Jellyfin ne s'affichent plus avant ceux de Jellyflix ; l'accueil natif ne se voit plus à travers pendant le fondu. En changeant de page (Accueil, Films, Séries), le fond reste sombre et seul le contenu fait le fondu : la page native n'apparaît plus dessous.\n- **Pages Films / Séries** : la place du bandeau est réservée dès l'ouverture, les rangées ne sautent plus vers le bas quand il arrive. Sur un écran peu haut, un grand logo ne remonte plus sous le titre et les pastilles.\n- Menu du compte : une seule animation d'ouverture, courte (l'ancienne, plus lente, passait par-dessus celle du nouveau menu).",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Interface/releases/download/v1.2.1/jellyflix-interface_1.2.1.11.zip",
+        "checksum": "afbbf87ca4be6f52935d648065867aed",
+        "timestamp": "2026-12-29T10:30:29Z"
+      },
       {
         "version": "1.2.0.12",
         "changelog": "- **Menu du compte refait** : grand avatar, nom et rôle en tête (clic : profil), icônes alignées, séparateurs, petite flèche à côté de l'avatar, ouverture animée, clavier (Échap, flèches). Ses styles sont maintenant dans le plugin : ils ne dépendent plus de la version du thème servie par jsDelivr.\n- Jellyfin 10.11 : le menu n'est plus coupé sous la barre du haut.\n- **Bandeau d'accueil** et **Rangée Top 10** : les réglages sont respectés partout. L'accueil Jellyflix (mode Modern) et les pages Films / Séries affichaient toujours le bandeau et le Top 10, même désactivés. Sans bandeau, l'en-tête et les rangées se placent sous la barre du haut.\n- **Recherche sans coupure** : avant, chaque pause dans la frappe rechargeait la page de résultats, qui reprenait le focus et coupait la saisie. Maintenant la page de résultats s'ouvre une seule fois, puis les résultats se mettent à jour pendant qu'on tape, dès la première lettre. Entrée lance la recherche tout de suite, Échap vide le champ.",
