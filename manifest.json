@@ -9,6 +9,22 @@
     "imageUrl": "",
     "versions": [
       {
+        "version": "1.5.0.12",
+        "changelog": "- **Aperçu au survol de la barre de temps** plus grand, comme sur Netflix ou YouTube : sa taille suit celle de l'écran (jusqu'à 320 px de large), un fond s'affiche pendant le chargement de l'image, et les planches de miniatures voisines sont chargées d'avance.\n- Nouveau panneau **Miniatures du lecteur** (administrateurs) pour fabriquer ces aperçus. Jellyfin les tire de ses images « trickplay », désactivées par défaut dans chaque bibliothèque. Le panneau les active bibliothèque par bibliothèque, lance ou arrête leur génération et en suit l'avancement. On l'ouvre depuis le menu du tableau de bord (section Jellyflix), ou depuis les réglages du lecteur quand la vidéo n'a pas encore de miniatures.\n- Statistiques du lecteur (touche **I**) : ligne « Miniatures », qui indique d'où vient l'aperçu (trickplay, images des chapitres, ou aucun).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Core/releases/download/v1.5.0/jellyflix-core_1.5.0.12.zip",
+        "checksum": "e35ed246a86af2c64cadea2f95f232ef",
+        "timestamp": "2026-12-29T13:00:37Z"
+      },
+      {
+        "version": "1.5.0.11",
+        "changelog": "- **Aperçu au survol de la barre de temps** plus grand, comme sur Netflix ou YouTube : sa taille suit celle de l'écran (jusqu'à 320 px de large), un fond s'affiche pendant le chargement de l'image, et les planches de miniatures voisines sont chargées d'avance.\n- Nouveau panneau **Miniatures du lecteur** (administrateurs) pour fabriquer ces aperçus. Jellyfin les tire de ses images « trickplay », désactivées par défaut dans chaque bibliothèque. Le panneau les active bibliothèque par bibliothèque, lance ou arrête leur génération et en suit l'avancement. On l'ouvre depuis le menu du tableau de bord (section Jellyflix), ou depuis les réglages du lecteur quand la vidéo n'a pas encore de miniatures.\n- Statistiques du lecteur (touche **I**) : ligne « Miniatures », qui indique d'où vient l'aperçu (trickplay, images des chapitres, ou aucun).",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Core/releases/download/v1.5.0/jellyflix-core_1.5.0.11.zip",
+        "checksum": "c848c6081f745d95fbb6ad486cc08e8b",
+        "timestamp": "2026-12-29T13:00:37Z"
+      },
+      {
         "version": "1.4.0.12",
         "changelog": "- **Nouveau lecteur.** L'interface Jellyflix remplace entièrement les commandes de Jellyfin, au lieu de retoucher la barre native, et pilote directement le moteur de lecture de Jellyfin. Fini les contrôles qui disparaissent, les boutons en double, la barre qui ne suit plus après la 2e vidéo. Si le moteur n'est pas trouvé, ou si l'option *Lecteur Jellyflix* est coupée, le lecteur natif reste en place.\n- Barre de progression : chapitres, mémoire tampon, miniatures au survol (trickplay, ou images des chapitres), temps restant ou durée totale au clic.\n- Panneau **Audio et sous-titres** : toutes les pistes avec langue, codec et canaux ; sous-titres forcés, externes, malentendants ; taille et décalage des sous-titres.\n- Panneau **Épisodes** : saisons de la série, progression de chaque épisode, épisode en cours.\n- Panneau **Vitesse**, et **Réglages** : qualité (débit maximal, ou Auto), format de l'image, luminosité / contraste / saturation, minuteur de sommeil (durée, ou fin de l'épisode), options, capture, Picture-in-Picture, raccourcis.\n- **Épisode suivant** : carte au début du générique (segment ou chapitre « Générique »), lancement après 12 s ; bouton dans la barre avec aperçu au survol. Après 3 épisodes enchaînés sans rien toucher, « Vous regardez toujours ? » avant le suivant.\n- **Passer l'intro / le résumé / le générique** : segments de Jellyfin, sinon chapitres nommés.\n- Les sous-titres remontent au-dessus des commandes quand elles sont affichées ; plus petits sur téléphone en portrait.\n- Tactile : commandes au centre, deux taps sur un côté = ±10 s (on peut enchaîner), panneaux en bas de l'écran.\n- Nouveaux raccourcis : **C** (sous-titres), **Z** (format), **N** (suivant), **G** (réglages), **?** (aide), Début / Fin.\n- Nouvelles options dans la carte **Lecteur** de la page Réglages : *Lecteur Jellyflix*, *« Vous regardez toujours ? »*, *Écran de pause*.\n- API : `Jellyflix.settings.toggle` accepte `def: false` (interrupteur coupé par défaut) ; `window.nfPlayer`.",
         "targetAbi": "12.0.0.0",
