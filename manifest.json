@@ -9,6 +9,22 @@
     "imageUrl": "",
     "versions": [
       {
+        "version": "1.3.1.12",
+        "changelog": "- **Lecteur : contrôles qui manquaient.** Jellyfin 12 garde plusieurs pages lecteur en mémoire (une seule affichée). Dès la 2e vidéo sans recharger la page, la barre de progression et les boutons Jellyflix restaient accrochés à l'ancienne page, cachée. Le lecteur vise maintenant toujours la page affichée.\n- La barre de progression de Jellyfin n'est masquée que si celle de Jellyflix est bien à côté : il reste toujours une barre.\n- Double-clic sur les côtés, double tape et touches **J** / **L** (±10 s) : ils ne faisaient rien (erreur « seek is not a function », une variable portait le même nom que la fonction).\n- Le calque du lecteur, transparent aux clics, ne bloque plus le défilement de la page.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Core/releases/download/v1.3.1/jellyflix-core_1.3.1.12.zip",
+        "checksum": "51fd90ba06a82410f9fb5e83500e6b19",
+        "timestamp": "2026-12-29T10:07:02Z"
+      },
+      {
+        "version": "1.3.1.11",
+        "changelog": "- **Lecteur : contrôles qui manquaient.** Jellyfin 12 garde plusieurs pages lecteur en mémoire (une seule affichée). Dès la 2e vidéo sans recharger la page, la barre de progression et les boutons Jellyflix restaient accrochés à l'ancienne page, cachée. Le lecteur vise maintenant toujours la page affichée.\n- La barre de progression de Jellyfin n'est masquée que si celle de Jellyflix est bien à côté : il reste toujours une barre.\n- Double-clic sur les côtés, double tape et touches **J** / **L** (±10 s) : ils ne faisaient rien (erreur « seek is not a function », une variable portait le même nom que la fonction).\n- Le calque du lecteur, transparent aux clics, ne bloque plus le défilement de la page.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Core/releases/download/v1.3.1/jellyflix-core_1.3.1.11.zip",
+        "checksum": "24b45c25a71e7f6d7e8e65b473f2b020",
+        "timestamp": "2026-12-29T10:07:02Z"
+      },
+      {
         "version": "1.3.0.12",
         "changelog": "- **Page Réglages refaite** : le bouton ⚙ en bas à droite disparaît. Les réglages Jellyflix sont maintenant dans la page Réglages de Jellyfin (menu du compte → Réglages, ou touche **?**) : profil en tête (photo, « Modifier le profil », « Se déconnecter »), couleur d'accent, taille des affiches, puis les options des modules en cartes (Accueil, Fiches, Navigation, Intro, Notifications…), avec une description pour chacune.\n- Les options qui demandent un rechargement portent la mention « au rechargement » et s'appliquent en quittant les réglages (ou tout de suite avec « Appliquer maintenant »).\n- Toutes les pages de réglages (Profil, Affichage, Accueil, Lecture, Sous-titres, Contrôles, Connexion rapide) ont un menu latéral commun et un titre ; sur téléphone, le menu devient la liste de la page Réglages, avec un lien retour sur chaque page.\n- Barre « Sauvegarder » : dès qu'un champ change, elle reste en bas de l'écran tant que le bouton de Jellyfin n'est pas visible.\n- Profil : la photo est cliquable et « Changer la photo » est toujours proposé.\n- **Plus de double barre de défilement** : quand une fenêtre plein écran est ouverte (accueil Jellyflix, fiche, planning, studio…), la page derrière ne défile plus.\n- Le mode d'affichage Modern est détecté sur toutes les pages de l'utilisateur (réglages, profil…), plus seulement sur les pages de navigation : la barre Jellyflix y est donc aussi.\n- Tableau de bord : section **Jellyflix** dans le menu de gauche (Réglages Jellyflix, et les outils des modules : Studio, Planning) à la place des boutons flottants, et couleurs du thème (le bleu devient rouge ou blanc). Jellyfin n'applique pas le CSS personnalisé à l'administration, d'où ces retouches dans le Core.\n- API : `Jellyflix.settings.toggle` accepte `desc` et `group` ; nouveaux `Jellyflix.settings.open()`, `Jellyflix.appearance` et `Jellyflix.dashboard.link()`.\n- `030-panel.js` devient `030-commun.js` ; nouveaux `050-reglages.js` et `060-tableau.js`.",
         "targetAbi": "12.0.0.0",
@@ -83,6 +99,22 @@
     "category": "General",
     "imageUrl": "",
     "versions": [
+      {
+        "version": "1.2.0.12",
+        "changelog": "- **Menu du compte refait** : grand avatar, nom et rôle en tête (clic : profil), icônes alignées, séparateurs, petite flèche à côté de l'avatar, ouverture animée, clavier (Échap, flèches). Ses styles sont maintenant dans le plugin : ils ne dépendent plus de la version du thème servie par jsDelivr.\n- Jellyfin 10.11 : le menu n'est plus coupé sous la barre du haut.\n- **Bandeau d'accueil** et **Rangée Top 10** : les réglages sont respectés partout. L'accueil Jellyflix (mode Modern) et les pages Films / Séries affichaient toujours le bandeau et le Top 10, même désactivés. Sans bandeau, l'en-tête et les rangées se placent sous la barre du haut.\n- **Recherche sans coupure** : avant, chaque pause dans la frappe rechargeait la page de résultats, qui reprenait le focus et coupait la saisie. Maintenant la page de résultats s'ouvre une seule fois, puis les résultats se mettent à jour pendant qu'on tape, dès la première lettre. Entrée lance la recherche tout de suite, Échap vide le champ.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Interface/releases/download/v1.2.0/jellyflix-interface_1.2.0.12.zip",
+        "checksum": "fd9ed157fd880ff92a47a6f352b8f4a6",
+        "timestamp": "2026-12-29T10:07:10Z"
+      },
+      {
+        "version": "1.2.0.11",
+        "changelog": "- **Menu du compte refait** : grand avatar, nom et rôle en tête (clic : profil), icônes alignées, séparateurs, petite flèche à côté de l'avatar, ouverture animée, clavier (Échap, flèches). Ses styles sont maintenant dans le plugin : ils ne dépendent plus de la version du thème servie par jsDelivr.\n- Jellyfin 10.11 : le menu n'est plus coupé sous la barre du haut.\n- **Bandeau d'accueil** et **Rangée Top 10** : les réglages sont respectés partout. L'accueil Jellyflix (mode Modern) et les pages Films / Séries affichaient toujours le bandeau et le Top 10, même désactivés. Sans bandeau, l'en-tête et les rangées se placent sous la barre du haut.\n- **Recherche sans coupure** : avant, chaque pause dans la frappe rechargeait la page de résultats, qui reprenait le focus et coupait la saisie. Maintenant la page de résultats s'ouvre une seule fois, puis les résultats se mettent à jour pendant qu'on tape, dès la première lettre. Entrée lance la recherche tout de suite, Échap vide le champ.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Interface/releases/download/v1.2.0/jellyflix-interface_1.2.0.11.zip",
+        "checksum": "61d24e725f97d20f67a3c1e89660c3cf",
+        "timestamp": "2026-12-29T10:07:10Z"
+      },
       {
         "version": "1.1.0.12",
         "changelog": "- Nécessite **Jellyflix Core 1.3.0** : les options passent dans la nouvelle page Réglages, rangées en cartes (Accueil, Fiches, Navigation, Intro, Animations) avec une description pour chacune.\n- **Barre de navigation** : la même partout, y compris sur les pages de réglages et le profil (avant, ces pages gardaient la barre de Jellyfin, avec le titre « Paramètres » et le menu).\n- **Photo de profil** : elle s'affiche tout de suite en haut à droite. Avant, elle ne venait qu'après un passage par la page Profil, car la barre lisait un cache de Jellyfin parfois périmé ; elle est maintenant relue sur le serveur.\n- Menu du compte refait, le même en Legacy et en Modern : Réglages, Profil, et pour les administrateurs Tableau de bord et Studio métadonnées, puis Se déconnecter.\n- Pages hors connexion (« Qui regarde ? », mot de passe oublié…) : plus de barre Jellyflix, juste le logo (classe `body.nf-standalone`).",
@@ -179,12 +211,28 @@
   {
     "guid": "36d91797-fa03-4d8e-acfe-51ae114a6694",
     "name": "Jellyflix Planning",
-    "description": "Séances répétables (séries, films, listes), calendrier, bloc « Au programme » sur l'accueil, rappels, bouton Lancer et export .ics. Le planning est enregistré sur le serveur par le plugin. Nécessite Jellyflix Core.",
+    "description": "Séances répétables (séries, films, listes), calendrier, bloc « Au programme » sur l'accueil, rappels, bouton Lancer, export .ics, journal des modifications et liste noire. Le planning est enregistré sur le serveur par le plugin. Nécessite Jellyflix Core.",
     "overview": "Planning des séances entre amis",
     "owner": "Erusel",
     "category": "General",
     "imageUrl": "",
     "versions": [
+      {
+        "version": "1.1.0.12",
+        "changelog": "- **Fiches** : le titre d'une séance (carte, grande affiche, onglet Séances), le bouton **Fiche** et chaque épisode / film de la séance ouvrent sa fiche. Avant, seules les séances de série avaient un bouton Fiche. Sur l'accueil, bouton ⓘ sur les cartes « Au programme ».\n- **Supprimer définitivement une date** (« Cette date » → « Supprimer cette date », ou sur une séance annulée / masquée) : elle disparaît du calendrier, de l'accueil et des rappels, et le suivi des épisodes l'ignore. Rétablissable depuis l'onglet Séances (« tout rétablir »). Pour une séance à date unique, c'est la séance entière qui part.\n- **Supprimer les séances terminées** d'un coup (onglet Séances).\n- **Journal** (onglet admin) : chaque modification, avec qui l'a faite et quand, notée par le serveur (les 1000 dernières), avec un filtre et un bouton Vider.\n- **Accès / liste noire** (onglet admin) : décocher un profil lui retire le planning : plus de page Planning, de lien dans la barre, de bloc « Au programme », de rappels ni de raccourci dans les Réglages. Le serveur refuse aussi de lui envoyer le planning (403). Les administrateurs gardent toujours l'accès.\n- Nouvelles routes : `GET /Jellyflix/Planning/Me`, `GET|POST /Jellyflix/Planning/Access`, `GET|DELETE /Jellyflix/Planning/Journal`. `POST /Jellyflix/Planning` accepte `?note=` pour le journal.\n- Accueil : une séance film n'affiche plus « Inception · Inception ».",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Planning/releases/download/v1.1.0/jellyflix-planning_1.1.0.12.zip",
+        "checksum": "8ac69b8b68e91115d45d12aebdb2ecf4",
+        "timestamp": "2026-12-29T10:07:00Z"
+      },
+      {
+        "version": "1.1.0.11",
+        "changelog": "- **Fiches** : le titre d'une séance (carte, grande affiche, onglet Séances), le bouton **Fiche** et chaque épisode / film de la séance ouvrent sa fiche. Avant, seules les séances de série avaient un bouton Fiche. Sur l'accueil, bouton ⓘ sur les cartes « Au programme ».\n- **Supprimer définitivement une date** (« Cette date » → « Supprimer cette date », ou sur une séance annulée / masquée) : elle disparaît du calendrier, de l'accueil et des rappels, et le suivi des épisodes l'ignore. Rétablissable depuis l'onglet Séances (« tout rétablir »). Pour une séance à date unique, c'est la séance entière qui part.\n- **Supprimer les séances terminées** d'un coup (onglet Séances).\n- **Journal** (onglet admin) : chaque modification, avec qui l'a faite et quand, notée par le serveur (les 1000 dernières), avec un filtre et un bouton Vider.\n- **Accès / liste noire** (onglet admin) : décocher un profil lui retire le planning : plus de page Planning, de lien dans la barre, de bloc « Au programme », de rappels ni de raccourci dans les Réglages. Le serveur refuse aussi de lui envoyer le planning (403). Les administrateurs gardent toujours l'accès.\n- Nouvelles routes : `GET /Jellyflix/Planning/Me`, `GET|POST /Jellyflix/Planning/Access`, `GET|DELETE /Jellyflix/Planning/Journal`. `POST /Jellyflix/Planning` accepte `?note=` pour le journal.\n- Accueil : une séance film n'affiche plus « Inception · Inception ».",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Erusel/Jellyflix-Planning/releases/download/v1.1.0/jellyflix-planning_1.1.0.11.zip",
+        "checksum": "4a1c0d5f2ecf2822c39cc94348b900f1",
+        "timestamp": "2026-12-29T10:07:00Z"
+      },
       {
         "version": "1.0.2.12",
         "changelog": "- Accès « Planning » depuis la section « Jellyflix » du menu du tableau de bord (Jellyflix Core 1.3.0) à la place du bouton flottant. Avec un Core plus ancien, le bouton flottant reste.\n- Le raccourci de la page Réglages (ancien panneau ⚙) est inchangé.",
